@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>রিপোর্ট</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="header">
+    সদস্য রিপোর্ট
+</div>
+
+<!-- Member Select -->
+
+<div class="form-container">
+
+    <h2>সদস্য নির্বাচন করুন</h2>
+
+    <select id="reportMember">
+        <option value="">সদস্য নির্বাচন করুন</option>
+    </select>
+
+    <button id="showStatementBtn">
+        বিবরণী দেখুন
+    </button>
+
+</div>
+
+<!-- Printable PDF Section -->
+
+<div id="pdfContent" style="padding: 10px; background: #fff;">
+    <div class="report-box">
+        <h3>সারসংক্ষেপ</h3>
+        <div id="reportSummary">
+            সদস্য নির্বাচন করুন
+        </div>
+    </div>
+
+    <div id="statementResult">
+    </div>
+</div>
+
+<!-- PDF Button -->
+
+<div class="form-container">
+    <button id="downloadPdfBtn">
+        📄 PDF Download
+    </button>
+</div>
+
+<!-- Committee -->
+
+<div class="committee">
+    <h3>কমিটি</h3>
+    <p>সভাপতি : <span id="showPresident">লোড হচ্ছে...</span></p>
+    <p>সহ-সভাপতি : <span id="showVicePresident">লোড হচ্ছে...</span></p>
+    <p>সাধারণ সম্পাদক : <span id="showSecretary">লোড হচ্ছে...</span></p>
+    <p>ক্যাশিয়ার : <span id="showCashier">লোড হচ্ছে...</span></p>
+    <p>সহকারী ক্যাশিয়ার : <span id="showAssistantCashier">লোড হচ্ছে...</span></p>
+</div>
+
+<!-- Bottom Menu -->
+
+<div class="bottom-menu">
+    <a href="index.html"><span>🏠</span>Dashboard</a>
+    <a href="member.html"><span>👥</span>সদস্য</a>
+    <a href="saving.html"><span>💰</span>সঞ্চয়</a>
+    <a href="income.html"><span>📈</span>আয়</a>
+    <a href="expense.html"><span>💸</span>খরচ</a>
+    <a href="land.html"><span>🌳</span>জমি</a>
+    <a href="report.html"><span>📄</span>রিপোর্ট</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

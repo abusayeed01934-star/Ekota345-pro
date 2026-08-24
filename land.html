@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>জমি বন্ধক ব্যবস্থাপনা</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="header">
+    জমি বন্ধক ব্যবস্থাপনা
+</div>
+
+<!-- Add Land Mortgage -->
+
+<div class="form-container">
+
+    <h2>নতুন জমি বন্ধক যোগ করুন</h2>
+
+    <input
+    type="text"
+    id="landName"
+    placeholder="নাম">
+
+    <input
+    type="text"
+    id="landPhone"
+    placeholder="মোবাইল নম্বর">
+
+    <input
+    type="text"
+    id="landSize"
+    placeholder="জমির পরিমাণ">
+
+    <input
+    type="number"
+    id="landAmount"
+    placeholder="বন্ধক টাকার পরিমাণ">
+
+    <button id="addLandBtn">
+        জমি বন্ধক যোগ করুন
+    </button>
+
+</div>
+
+<!-- Total Land Mortgage -->
+
+<div class="total-box">
+
+    মোট জমি বন্ধক :
+    <span id="landTotal">
+        ৳ 0
+    </span>
+
+</div>
+
+<!-- Land List -->
+
+<div id="landList">
+
+</div>
+
+<!-- Bottom Menu -->
+
+<div class="bottom-menu">
+
+    <a href="index.html">
+        <span>🏠</span>
+        Dashboard
+    </a>
+
+    <a href="member.html">
+        <span>👥</span>
+        সদস্য
+    </a>
+
+    <a href="saving.html">
+        <span>💰</span>
+        সঞ্চয়
+    </a>
+
+    <a href="income.html">
+        <span>📈</span>
+        আয়
+    </a>
+
+    <a href="expense.html">
+        <span>💸</span>
+        খরচ
+    </a>
+
+    <a href="land.html">
+        <span>🌳</span>
+        জমি
+    </a>
+
+    <a href="report.html">
+        <span>📄</span>
+        রিপোর্ট
+    </a>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

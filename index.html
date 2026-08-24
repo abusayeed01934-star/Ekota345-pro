@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>লগইন - একতা ঐক্য সমবায় সমিতি</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="login-card">
+      <h2>একতা ঐক্য সমবায় সমিতি</h2>
+      <p class="subtitle">আপনার অ্যাকাউন্টে প্রবেশ করুন</p>
+
+      <!-- এডমিন ও সদস্য সুইচ করার ট্যাব -->
+      <div class="tab-buttons">
+        <button id="adminTabBtn" class="tab-btn active">এডমিন লগইন</button>
+        <button id="memberTabBtn" class="tab-btn">সদস্য লগইন</button>
+      </div>
+
+      <!-- এডমিন লগইন ফর্ম -->
+      <form id="adminLoginForm" class="login-form">
+        <div class="input-group">
+          <label for="adminPassword">এডমিন পাসওয়ার্ড</label>
+          <input type="password" id="adminPassword" placeholder="পাসওয়ার্ড লিখুন" required>
+        </div>
+        <button type="submit" class="btn-primary">প্রবেশ করুন</button>
+      </form>
+
+      <!-- সদস্য লগইন ফর্ম -->
+      <form id="memberLoginForm" class="login-form hidden">
+        <div class="input-group">
+          <label for="memberPhoneInput">মোবাইল নম্বর / সদস্য আইডি</label>
+          <input type="text" id="memberPhoneInput" placeholder="যেমন: 01700000000" required>
+        </div>
+        <button type="submit" class="btn-primary">হিসাব দেখুন</button>
+      </form>
+
+      <!-- তথ্য দেখানোর বক্স -->
+      <div id="loginResult" class="result-box hidden"></div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

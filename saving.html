@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>সঞ্চয় ব্যবস্থাপনা</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="header">
+    সঞ্চয় ব্যবস্থাপনা
+</div>
+
+<!-- Add Saving -->
+
+<div class="form-container">
+
+    <h2>সঞ্চয় যোগ করুন</h2>
+
+    <select id="savingMonth">
+
+        <option value="">
+            মাস নির্বাচন করুন
+        </option>
+
+        <option value="জানুয়ারি">জানুয়ারি</option>
+        <option value="ফেব্রুয়ারি">ফেব্রুয়ারি</option>
+        <option value="মার্চ">মার্চ</option>
+        <option value="এপ্রিল">এপ্রিল</option>
+        <option value="মে">মে</option>
+        <option value="জুন">জুন</option>
+        <option value="জুলাই">জুলাই</option>
+        <option value="আগস্ট">আগস্ট</option>
+        <option value="সেপ্টেম্বর">সেপ্টেম্বর</option>
+        <option value="অক্টোবর">অক্টোবর</option>
+        <option value="নভেম্বর">নভেম্বর</option>
+        <option value="ডিসেম্বর">ডিসেম্বর</option>
+
+    </select>
+
+    <select id="savingMember">
+
+        <option value="">
+            সদস্য নির্বাচন করুন
+        </option>
+
+    </select>
+
+    <input
+    type="number"
+    id="savingAmount"
+    placeholder="সঞ্চয়ের পরিমাণ">
+
+    <button id="addSavingBtn">
+        সঞ্চয় যোগ করুন
+    </button>
+
+</div>
+
+<!-- Filter Month -->
+
+<div class="form-container">
+
+    <h2>মাসভিত্তিক সঞ্চয়</h2>
+
+    <select id="filterMonth">
+
+        <option value="">
+            সব মাস
+        </option>
+
+        <option value="জানুয়ারি">জানুয়ারি</option>
+        <option value="ফেব্রুয়ারি">ফেব্রুয়ারি</option>
+        <option value="মার্চ">মার্চ</option>
+        <option value="এপ্রিল">এপ্রিল</option>
+        <option value="মে">মে</option>
+        <option value="জুন">জুন</option>
+        <option value="জুলাই">জুলাই</option>
+        <option value="আগস্ট">আগস্ট</option>
+        <option value="সেপ্টেম্বর">সেপ্টেম্বর</option>
+        <option value="অক্টোবর">অক্টোবর</option>
+        <option value="নভেম্বর">নভেম্বর</option>
+        <option value="ডিসেম্বর">ডিসেম্বর</option>
+
+    </select>
+
+</div>
+
+<!-- Total -->
+
+<div class="total-box">
+
+    মোট সঞ্চয় :
+    <span id="monthTotal">
+        ৳ 0
+    </span>
+
+</div>
+
+<!-- Saving List -->
+
+<div id="savingList">
+
+</div>
+
+<!-- Bottom Menu -->
+
+<div class="bottom-menu">
+
+    <a href="index.html">
+        <span>🏠</span>
+        Dashboard
+    </a>
+
+    <a href="member.html">
+        <span>👥</span>
+        সদস্য
+    </a>
+
+    <a href="saving.html">
+        <span>💰</span>
+        সঞ্চয়
+    </a>
+
+    <a href="income.html">
+        <span>📈</span>
+        আয়
+    </a>
+
+    <a href="expense.html">
+        <span>💸</span>
+        খরচ
+    </a>
+
+    <a href="land.html">
+        <span>🌳</span>
+        জমি
+    </a>
+
+    <a href="report.html">
+        <span>📄</span>
+        রিপোর্ট
+    </a>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

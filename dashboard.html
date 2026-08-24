@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>একতা ঐক্য সমবায় সমিতি</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<!-- Login Modal -->
+<div id="loginModal" class="login-overlay">
+  <div class="login-box">
+    <h2>🔒 এডমিন লগইন</h2>
+    <input type="password" id="adminPassword" placeholder="পাসওয়ার্ড দিন">
+    <button id="loginBtn">লগইন করুন</button>
+  </div>
+</div>
+
+<div class="header">
+    একতা ঐক্য সমবায় সমিতি
+</div>
+
+<!-- Dashboard -->
+
+<div class="dashboard">
+
+    <div class="card">
+        <h3>মোট সদস্য</h3>
+        <p id="totalMember">0</p>
+    </div>
+
+    <div class="card">
+        <h3>মোট সঞ্চয়</h3>
+        <p id="totalSaving">৳0</p>
+    </div>
+
+    <div class="card">
+        <h3>মোট আয়</h3>
+        <p id="totalIncome">৳0</p>
+    </div>
+
+    <div class="card">
+        <h3>মোট খরচ</h3>
+        <p id="totalExpense">৳0</p>
+    </div>
+
+    <div class="card">
+        <h3>জমি বন্ধক</h3>
+        <p id="totalLand">৳0</p>
+    </div>
+
+    <div class="card">
+        <h3>বর্তমান ব্যালেন্স</h3>
+        <p id="netBalance">৳0</p>
+    </div>
+
+</div>
+
+<!-- Summary -->
+
+<div class="total-box">
+    সমিতির সারসংক্ষেপ
+</div>
+
+<!-- Committee Display -->
+
+<div class="committee">
+    <h3>কমিটি</h3>
+    <p>সভাপতি : <span id="showPresident">লোড হচ্ছে...</span></p>
+    <p>সহ-সভাপতি : <span id="showVicePresident">লোড হচ্ছে...</span></p>
+    <p>সাধারণ সম্পাদক : <span id="showSecretary">লোড হচ্ছে...</span></p>
+    <p>ক্যাশিয়ার : <span id="showCashier">লোড হচ্ছে...</span></p>
+    <p>সহকারী ক্যাশিয়ার : <span id="showAssistantCashier">লোড হচ্ছে...</span></p>
+</div>
+
+<div class="form-container">
+
+<h2>কমিটি তথ্য আপডেট করুন</h2>
+
+<input type="text" id="president" placeholder="সভাপতি">
+<input type="text" id="vicePresident" placeholder="সহ-সভাপতি">
+<input type="text" id="secretary" placeholder="সাধারণ সম্পাদক">
+<input type="text" id="cashier" placeholder="ক্যাশিয়ার">
+<input type="text" id="assistantCashier" placeholder="সহকারী ক্যাশিয়ার">
+
+<button id="saveCommitteeBtn">
+কমিটি তথ্য সংরক্ষণ
+</button>
+
+</div>
+<button onclick="window.downloadDatabaseBackup()" class="edit-btn" style="background:#17a2b8;">📥 ডাটা ব্যাকআপ ডাউনলোড</button>
+
+<!-- Bottom Menu -->
+
+<div class="bottom-menu">
+    <a href="index.html"><span>🏠</span>Dashboard</a>
+    <a href="member.html"><span>👥</span>সদস্য</a>
+    <a href="saving.html"><span>💰</span>সঞ্চয়</a>
+    <a href="income.html"><span>📈</span>আয়</a>
+    <a href="expense.html"><span>💸</span>খরচ</a>
+    <a href="land.html"><span>🌳</span>জমি</a>
+    <a href="report.html"><span>📄</span>রিপোর্ট</a>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>সদস্য ব্যবস্থাপনা</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div id="loginModal" class="login-overlay">
+  <div class="login-box">
+    <h2>🔒 এডমিন লগইন</h2>
+    <input type="password" id="adminPassword" placeholder="পাসওয়ার্ড দিন">
+    <button id="loginBtn">লগইন করুন</button>
+  </div>
+</div>
+
+<div class="header">
+    সদস্য ব্যবস্থাপনা
+</div>
+
+<!-- Add Member Form -->
+
+<div class="form-container">
+
+    <h2>নতুন সদস্য যোগ করুন</h2>
+
+    <input type="text" id="memberName" placeholder="সদস্যের নাম">
+    <input type="text" id="memberPhone" placeholder="মোবাইল নম্বর">
+
+    <button id="addMemberBtn">
+        সদস্য যোগ করুন
+    </button>
+
+</div>
+
+<!-- Member Summary -->
+
+<div class="total-box">
+    মোট সদস্য :
+    <span id="totalMember">0</span>
+</div>
+
+<!-- Member List -->
+<input type="text" id="searchMemberInput" placeholder="🔍 নাম বা মোবাইল নম্বর দিয়ে খুঁজুন..." style="width: 100%; padding: 10px; margin-bottom: 15px; border-radius: 6px; border: 1px solid #ccc; box-sizing: border-box;">
+
+<div id="memberList">
+
+</div>
+
+<!-- Bottom Menu -->
+
+<div class="bottom-menu">
+    <a href="index.html"><span>🏠</span>Dashboard</a>
+    <a href="member.html"><span>👥</span>সদস্য</a>
+    <a href="saving.html"><span>💰</span>সঞ্চয়</a>
+    <a href="income.html"><span>📈</span>আয়</a>
+    <a href="expense.html"><span>💸</span>খরচ</a>
+    <a href="land.html"><span>🌳</span>জমি</a>
+    <a href="report.html"><span>📄</span>রিপোর্ট</a>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
